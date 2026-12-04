@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Librarian Agent"
+abstract: "Automated bioactive peptide literature search and Milk Bioactive Peptide Database update tool. Searches UniProt and the literature for peptides and classifies their bioactivity."
+type: software
+authors:
+  - family-names: Kuhfeld
+    given-names: Russell F.
+    orcid: "https://orcid.org/0000-0002-4065-9729"
+    affiliation: "Oregon State University"
+version: 1.0.0
+doi: 10.5281/zenodo.20619270
+license: MIT
+repository-code: "https://github.com/Kuhfeldrf/UniProt_Search"
+keywords:
+  - bioactive peptides
+  - peptidomics
+  - research software
